@@ -83,6 +83,7 @@ header img {
     text-decoration: none;
     border-radius: 5px;
 }
+
 .header-botons {
     display: flex;
     gap: 15px;
@@ -123,12 +124,14 @@ section p {
     border-radius: 7px;
     padding: 20px;
 }
+
 #sobre-mi p {
     font-size: 1.2rem;       
     color: #e2e8f0;         
     line-height: 1.8;        
     max-width: 850px;         
 }
+
 .card {
     margin-bottom: 12px;
 }
@@ -234,8 +237,13 @@ section p {
 
 .projecte-links {
     margin-top: auto;
-    padding-top: 12px;
+    padding-top: 14px;
     border-top: 1px solid #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
 }
 
 .projecte-links a {
@@ -244,14 +252,28 @@ section p {
     gap: 5px;
     color: #f8fafc;
     text-decoration: none;
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     font-weight: bold;
-    transition: color 0.2s ease;
+    transition: all 0.2s ease;
 }
 
 .projecte-links a:hover {
     color: #38bdf8;
 }
+
+.projecte-links a.boto-app {
+    padding: 7px 12px;
+    background: #38bdf8;
+    color: #0f172a;
+    border-radius: 5px;
+    font-size: 0.85rem;
+}
+
+.projecte-links a.boto-app:hover {
+    background: #7dd3fc;
+    color: #0f172a;
+}
+
 .sense-projectes {
     grid-column: 1 / -1;
     text-align: center;
@@ -260,6 +282,7 @@ section p {
     border: 1px dashed #334155;
     border-radius: 8px;
 }
+
 #contacte {
     text-align: center;
 }
@@ -299,6 +322,7 @@ section p {
     background: #1e293b;
     transform: translateY(-2px);
 }
+
 footer {
     text-align: center;
     padding: 30px;
@@ -306,9 +330,7 @@ footer {
     border-top: 1px solid #334155;
 }
 
-
 @media (max-width: 700px) {
-
     nav {
         gap: 10px;
         flex-wrap: wrap;
